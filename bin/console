@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+require 'bundler/setup'
+require 'orion_chat'
+puts 'OrionChat console loaded.'
+require 'irb'; IRB.start
